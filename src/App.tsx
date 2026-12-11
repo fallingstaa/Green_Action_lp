@@ -291,7 +291,7 @@ function App() {
         <section className="section approach" id="approach">
           <div className="approach-intro reveal">
             <Eyebrow>{t.approach.eyebrow}</Eyebrow>
-            <h2>{t.approach.title} <em>{t.approach.titleEm}</em></h2>
+            <h2>{t.approach.title}{lang === "km" ? "" : " "}<em>{t.approach.titleEm}</em></h2>
             <p>{t.approach.text}</p>
           </div>
           <div className="process reveal">
