@@ -1,9 +1,15 @@
-
 {
-  "title": "Green Action (Cambodia) Co., Ltd.",
-  "description": "This corporate website showcases Green Action (Cambodia) Co., Ltd., highlighting their responsible mineral exploration efforts and commitment to sustainable development in Cambodia.",
+  "title": "Green Action (Cambodia) Co., Ltd. | Responsible Mineral Exploration",
+  "description": "Green Action (Cambodia) Co., Ltd. carries out responsible mineral exploration in Cambodia, including projects in Kampong Speu and Battambang, with a commitment to sustainable development.",
+  "language": "en",
   "robots": {
     "index": true
+  },
+  "icons": {
+    "icon": "/logo.png"
+  },
+  "openGraph": {
+    "image": "https://greenactioncambodia.site/logo.png"
   },
   "accessibility": {
     "addBypassLinks": false,
